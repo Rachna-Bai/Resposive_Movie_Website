@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Movie Website</title>
+    <link rel="stylesheet" href="movie.css">
+
+    <!-- Boxicons -->
+     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+     <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <a href="#" class="logo">
+            <i class='bx bxs-movie'></i> Movies
+        </a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+        
+        <!-- Menu -->
+        <ul class="navbar">
+            <li><a href="#home" class="home-active">Home</a></li>
+            <li><a href="#movies">Movies</a></li>
+            <li><a href="#coming">Coming</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+        <a href="#" class="btn">Sign In</a>
+    </header>
+    <!-- Home -->
+     <section class="home swiper" id="home">
+        <div class="swiper-wrapper">
+            <!-- Box1 -->
+            <div class="swiper-slide container">
+                <img src="home1.jpg" alt="">
+                <div class="home-text">
+                    <span>Marvel Universe</span>
+                    <h1>The Scared <br> The Untold Story</h1>
+                    <a href="#" class="btn">Book Now</a>
+                    <a href="#" class="play">
+                        <i class='bx bx-play'></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Box2 -->
+            <div class="swiper-slide container">
+                <img src="home2.jpg" alt="">
+                <div class="home-text">
+                    <span>Marvel Universe</span>
+                    <h1>WEDNESDAY</h1>
+                    <a href="#" class="btn">Book Now</a>
+                    <a href="#" class="play">
+                        <i class='bx bx-play'></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Box3 -->
+            <div class="swiper-slide container">
+                <img src="home3.jpg" alt="">
+                <div class="home-text">
+                    <span>Marvel Universe</span>
+                    <h1>The UnWanted <br> Mystery</h1>
+                    <a href="#" class="btn">Book Now</a>
+                    <a href="#" class="play">
+                        <i class='bx bx-play'></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+     </section>
+
+     <!-- Movies -->
+      <section class="movies" id="movies">
+        <h2 class="heading">Opening This Week</h2>
+
+        <!-- Movies Container -->
+         <div class="movies-container">
+            <!-- Box1 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m1.jpg" alt="">
+                </div>
+                <h3>The Scared</h3>
+                <span>120 min | Horror</span>
+            </div>
+            <!-- Box2 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m2.jpg" alt="">
+                </div>
+                <h3>Wednesday</h3>
+                <span>120 min | Comedy Horror</span>
+            </div>
+            <!-- Box3 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m3.jpg" alt="">
+                </div>
+                <h3>Mystery</h3>
+                <span>120 min | Supernatural Mystery</span>
+            </div>
+            <!-- Box4 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m4.jpg" alt="">
+                </div>
+                <h3>Escape From <br>New York</h3>
+                <span>120 min | Adventure</span>
+            </div>
+            <!-- Box5 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m5.jpg" alt="">
+                </div>
+                <h3>Titanic</h3>
+                <span>120 min | Romentic/Historic</span>
+            </div>
+            <!-- Box6 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m6.jpg" alt="">
+                </div>
+                <h3>La-Mummai</h3>
+                <span>120 min | Action-Adventure</span>
+            </div>
+            <!-- Box7 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m7.jpg" alt="">
+                </div>
+                <h3>Fright Night</h3>
+                <span>120 min | Horror</span>
+            </div>
+            <!-- Box8 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m8.jpg" alt="">
+                </div>
+                <h3>BeetleJuice</h3>
+                <span>120 min | Comedy</span>
+            </div>
+            <!-- Box9 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m9.jpg" alt="">
+                </div>
+                <h3>Lord Of The Rings</h3>
+                <span>120 min | Epic Fantacy</span>
+            </div>
+            <!-- Box10 -->
+             <div class="box">
+                <div class="box-img">
+                     <img src="m10.jpg" alt="">
+                </div>
+                <h3>Maleficent</h3>
+                <span>120 min | Fantacy</span>
+            </div>
+         </div>
+      </section>
+
+      <!-- Coming -->
+       <section class="coming" id="coming">
+        <h2 class="heading">Coming Soon</h2>
+        <!-- Coming Container -->
+         <div class="coming-container swiper">
+            <div class="swiper-wrapper">
+                <!-- Box1 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m1.jpg" alt="">
+                </div>
+                <h3>The Scared</h3>
+                <span>120 min | Horror</span>
+            </div>
+            <!-- Box2 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m2.jpg" alt="">
+                </div>
+                <h3>Wednesday</h3>
+                <span>120 min | Comedy Horror</span>
+            </div>
+            <!-- Box3 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m3.jpg" alt="">
+                </div>
+                <h3>Mystery</h3>
+                <span>120 min | Supernatural Mystery</span>
+            </div>
+            <!-- Box4 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m4.jpg" alt="">
+                </div>
+                <h3>Escape From <br>New York</h3>
+                <span>120 min | Adventure</span>
+            </div>
+            <!-- Box5 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m5.jpg" alt="">
+                </div>
+                <h3>Titanic</h3>
+                <span>120 min | Romentic/Historic</span>
+            </div>
+            <!-- Box6 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m6.jpg" alt="">
+                </div>
+                <h3>La-Mummai</h3>
+                <span>120 min | Action-Adventure</span>
+            </div>
+            <!-- Box7 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m7.jpg" alt="">
+                </div>
+                <h3>Fright Night</h3>
+                <span>120 min | Horror</span>
+            </div>
+            <!-- Box8 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m8.jpg" alt="">
+                </div>
+                <h3>BeetleJuice</h3>
+                <span>120 min | Comedy</span>
+            </div>
+            <!-- Box9 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m9.jpg" alt="">
+                </div>
+                <h3>Lord Of The Rings</h3>
+                <span>120 min | Epic Fantacy</span>
+            </div>
+            <!-- Box10 -->
+             <div class="swiper-slide box">
+                <div class="box-img">
+                     <img src="m10.jpg" alt="">
+                </div>
+                <h3>Maleficent</h3>
+                <span>120 min | Fantacy</span>
+            </div>
+            </div>
+
+         </div>
+       </section>
+
+       <!-- NewsLetter -->
+        <section class="newsletter" id="newsletter">
+            <h2>Subscribe To Get <br>NewsLetter</h2>
+            <form action="">
+                <input type="email"class="email" placeholder=" Enter Email..." required>
+                <input type="submit" value="Subscribe" class="btn">
+            </form>
+        </section>
+
+        <!-- Footer -->
+         <section class="footer">
+            <a href="#" class="logo">
+            <i class='bx bxs-movie'></i> Movies
+        </a>
+        <div class="social">
+            <a href="#"><i class="bx bxl-facebook"></i></a>
+            <a href="#"><i class="bx bxl-twitter"></i></a>
+            <a href="#"><i class="bx bxl-instagram"></i></a>
+            <a href="#"><i class="bx bxl-tiktok"></i></a>
+        </div>
+         </section>
+
+         <!-- Copyright -->
+          <div class="copyright">
+            <p>&#169; CarpoolVenom All Right Reserved.</p>
+          </div>
+     <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Link to custom JS -->
+   <script src="movie.js"></script>
+</body>
+</html>
